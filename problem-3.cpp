@@ -1,3 +1,15 @@
+// Take a singly linked list as input, then print the maximum value of them.
+
+
+
+// Sample Input
+// Sample Output
+// 2 4 1 3 5 4 2 5 -1
+// 5
+// 5 4 1 2 5 6 8 4 1 3 -1
+// 8
+
+
 #include <bits/stdc++.h>
 using namespace std;
 
